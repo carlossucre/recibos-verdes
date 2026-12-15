@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recibos verdes sin drama</title>
+<meta name="claude:search" content="Página de venta de una guía en PDF para autónomos en Portugal que quieren llevar sus recibos verdes con un agente de inteligencia artificial. Muestra el problema, cómo funciona el método, el contenido por capítulos, páginas de muestra, el autor y preguntas frecuentes, con botones de compra. Estilo landing de infoproducto en verde y blanco con ilustraciones.">
+<meta name="description" content="Guía práctica para llevar tus recibos verdes en Portugal con un agente de IA: emitir en un minuto, vigilar el límite de 15.000 €, la Segurança Social y el IRS, y llegar a fin de año con todo listo para tu contabilista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1f18);--ink:light-dark(#18231d,#eef3ef);--soft:light-dark(#4a564f,#b9c7be);
+--verde:#1E5E43;--verdeh:light-dark(#1E5E43,#123a29);--rojo:#D64541;--crema:light-dark(#F6EFE4,#17291f);--linea:light-dark(#e3e0d8,#284236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:20px;line-height:1.25}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--rojo);color:#fff;font:700 17px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible,summary:focus-visible,.nav a:focus-visible,.pv button:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.lead{font:italic 21px/1.5 Lora,Georgia,serif;color:var(--soft)}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,16px);background:var(--verde);color:#fff}
+.nav b{font:800 17px Manrope,sans-serif}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.hero{background:var(--verde);color:#fff;padding-top:clamp(28px,4vw,56px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1 span{display:block;color:#ffd7cf}
+.hero p{font-size:19px;color:#e3efe8}
+.hero ul{list-style:none;padding:0;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:8px}
+.hero li{background:rgba(255,255,255,.12);padding:6px 14px;border-radius:999px;font-size:15px}
+.hero .note{font-size:14px;color:#c9ddd2;margin-top:14px}
+.covers{position:relative;padding:0 0 0 8%}
+.covers img.c{border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.covers img.pt{position:absolute;width:52%;right:-4%;bottom:-6%;transform:rotate(5deg);border-radius:6px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.covers img.av{position:absolute;left:-6%;bottom:-4%;width:30%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.two img{border-radius:14px}
+.crema{background:var(--crema)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.step{background:var(--bg);border:1px solid var(--linea);border-radius:16px;padding:22px}
+.step b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--verde);color:#fff;font:800 16px Manrope;margin-bottom:12px}
+.chat{max-width:520px;margin:28px 0 0;display:grid;gap:8px;font-size:15px}
+.chat div{padding:10px 14px;border-radius:14px;max-width:88%}
+.chat .yo{justify-self:end;background:var(--verde);color:#fff;border-bottom-right-radius:4px}
+.chat .ag{background:var(--bg);border:1px solid var(--linea);border-bottom-left-radius:4px}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px}
+.part{border-top:4px solid var(--verde);padding-top:14px}
+.part h3{margin-bottom:8px}
+.part ol{margin:0;padding-left:1.3em;color:var(--soft);font-size:15.5px}
+.part li{margin-bottom:6px}
+.extra{margin-top:28px;background:var(--crema);border-radius:16px;padding:20px 24px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15.5px}
+.pv{position:relative;margin-top:28px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.track figure{flex:0 0 min(300px,72vw);margin:0;scroll-snap-align:start}
+.track img{border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.track figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.pv nav{display:flex;gap:10px;margin-top:10px}
+.pv button{width:44px;height:44px;border-radius:50%;border:1px solid var(--linea);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.checks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px}
+.checks li{padding-left:34px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E")}
+.author{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+.author img{max-height:420px;margin:0 auto}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.fit>div{border-radius:16px;padding:24px;border:1px solid var(--linea)}
+.fit ul{margin:0;padding-left:1.2em}.fit li{margin-bottom:8px}
+.fit .si{background:var(--crema);border-color:transparent}
+.honest{border-left:4px solid var(--rojo);padding:4px 0 4px 20px;margin-top:8px}
+details{border-bottom:1px solid var(--linea);padding:16px 0}
+summary{cursor:pointer;font:700 18px/1.4 Manrope,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--verde)}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--soft)}
+.final{background:var(--verde);color:#fff;text-align:center}
+.final p{margin-inline:auto;color:#e3efe8}
+.final .box{background:#fff;color:#18231d;max-width:520px;margin:28px auto 0;border-radius:20px;padding:28px}
+.final .box ul{text-align:left;margin:0 0 20px;padding-left:1.2em}
+.final .price{font:800 44px Manrope,sans-serif;color:var(--verde);margin:0 0 10px}
+.final .small{font-size:14px;color:#4a564f;margin:14px auto 0}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:860px){.hero .in,.two,.author{grid-template-columns:minmax(0,1fr)}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.covers{max-width:420px;margin:0 auto 40px}.author img{max-height:300px}}
+@media(max-width:560px){.parts,.checks,.fit{grid-template-columns:minmax(0,1fr)}h1{font-size:40px}}
+</style>
+</head>
+<body>
+
+<div class="nav"><b>Recibos verdes sin drama</b><a class="btn buy" href="#comprar">Quiero la guía</a></div>
+
+<section class="hero band">
+  <div class="in">
+    <div>
+      <h1>Recibos verdes<span>sin drama</span></h1>
+      <p>La guía para llevar tus finanzas de autónomo en Portugal con un agente de inteligencia artificial. Emite cada recibo en un minuto, vigila tus números todo el año y llega a diciembre con una carpeta lista para tu contabilista.</p>
+      <ul><li>89 páginas</li><li>En español y en português</li><li>PDF, descarga inmediata</li></ul>
+      <a class="btn buy" href="#comprar">Quiero la guía</a>
+      <p class="note">No necesitas saber nada de tecnología. Si sabes escribir un WhatsApp, puedes montar este sistema.</p>
+    </div>
+    <div class="covers">
+      <img class="c" src="pag-portada.jpg" alt="Portada de la guía Recibos verdes sin drama">
+      <img class="pt" src="pag-portada-pt.jpg" alt="Portada de la edición en portugués, Recibos verdes sem drama">
+      <img class="av" src="avatar-saluda.png" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in two">
+    <div>
+      <h2>Diez minutos por recibo, sesenta veces al año</h2>
+      <p class="lead">Un cliente te paga. Te alegras. Y empieza lo otro.</p>
+      <p>Entrar al Portal das Finanças, buscar la contraseña, perderte en los menús, escribir otra vez el mismo NIF, la misma descripción, el mismo motivo de exención. Descargar el PDF, guardarlo en alguna parte y, si te acuerdas, apuntarlo en una hoja de cálculo.</p>
+      <p>Y debajo de todo eso, la duda de siempre: ¿cuánto llevo facturado?, ¿me acerco al límite del IVA?, ¿presenté la declaración de la Segurança Social?</p>
+      <p><b>No te falta saber. Te falta alguien que haga lo aburrido por ti, sin olvidarse de nada.</b></p>
+    </div>
+    <img src="agobio.jpg" alt="Ilustración de un autónomo agobiado frente al ordenador, rodeado de papeles">
+  </div>
+</section>
+
+<section class="band crema">
+  <div class="in">
+    <h2>Un asistente que se encarga de tus recibos verdes</h2>
+    <p class="lead">Un agente de IA no es un chat que te dice qué hacer. Es un asistente con su propio ordenador, memoria y carpetas, que lo hace por ti y te lo enseña antes.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Le escribes una frase</h3><p>«La editorial me pagó 450 € de la corrección de junio, emite la fatura-recibo». Desde el móvil, cuando te paguen.</p></div>
+      <div class="step"><b>2</b><h3>Revisas el borrador y dices «sí»</h3><p>Prepara el recibo con el cliente, el NIF y el IVA correctos. Nunca emite nada sin tu visto bueno.</p></div>
+      <div class="step"><b>3</b><h3>A fin de mes, un PDF con todo</h3><p>El último día te manda todos los recibos del mes en un solo archivo, con el total y lo acumulado del año.</p></div>
+    </div>
+    <div class="two" style="margin-top:40px">
+      <img src="chat-agente.jpg" alt="Ilustración: a la izquierda un chat que da instrucciones, a la derecha un agente que hace el trabajo">
+      <div>
+        <h3>Así es una conversación real con el agente</h3>
+        <div class="chat">
+          <div class="yo">La Livraria Atlântica me pagó 300 € por la corrección del folleto de Navidad.</div>
+          <div class="ag">Borrador: Livraria Atlântica, Lda. · fatura-recibo · «Corrección del folleto de Navidad» · 300,00 € · IVA exento, artículo 53.º. ¿Lo emito?</div>
+          <div class="yo">Sí, emítelo.</div>
+          <div class="ag">Emitido y guardado. Llevas 9.240 € facturados este año.</div>
+        </div>
+        <p style="font-size:14px;color:var(--soft);margin-top:10px">Ejemplo de la guía, con nombres cambiados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Lo que hay dentro</h2>
+    <p>Quince capítulos contados como se lo explicaría a un amigo tomando un café, con ejemplos, conversaciones reales con el agente e ilustraciones en cada capítulo.</p>
+    <div class="parts" id="parts"></div>
+    <div class="extra"><b>Y además:</b><span>Las instrucciones de mi agente, listas para copiar</span><span>50 frases para pedirle cosas</span><span>Calendario del autónomo</span><span>Glosario español – português</span></div>
+  </div>
+</section>
+
+<section class="band crema">
+  <div class="in">
+    <h2>Echa un vistazo por dentro</h2>
+    <div class="pv">
+      <div class="track" id="track"></div>
+      <nav><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Siguiente">›</button></nav>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in two">
+    <div>
+      <h2>Al terminar la guía vas a tener</h2>
+      <ul class="checks">
+        <li>Tu propio agente «Finanzas Portugal» funcionando</li>
+        <li>Cada recibo emitido en un minuto, sin entrar al portal</li>
+        <li>Un aviso cada mes con lo que llevas y cuánto te queda hasta los 15.000 €</li>
+        <li>La Segurança Social y sus fechas bajo control</li>
+        <li>Claro cómo facturar a clientes de Europa y del resto del mundo</li>
+        <li>Certidões del portal en cinco minutos, sin buscarlas</li>
+        <li>Un PDF por mes y una carpeta del año ordenada</li>
+        <li>Todo listo para entregárselo a tu contabilista</li>
+      </ul>
+    </div>
+    <img src="contador.jpg" alt="Ilustración: un contabilista sonríe al recibir una carpeta ordenada">
+  </div>
+</section>
+
+<section class="band crema">
+  <div class="in author">
+    <img src="avatar-explica.png" alt="Ilustración de Carlos Caguana">
+    <div>
+      <h2>Hola, soy Carlos Caguana</h2>
+      <p>Soy venezolano, estudié Literatura y me dedico a la edición de libros. En Perú trabajé de mesero, monté un negocio de paseo de perros y aprendí algo que me cambió la vida: <b>lo primero es formalizarse</b>. Gracias a tener todo en regla, un banco aceptó mis ingresos y pude comprar un apartamento.</p>
+      <p>Hoy vivo en Portugal con mi perrita y trabajo en remoto para autores de Perú, México y Estados Unidos. Al llegar me tocó otra vez entender un sistema fiscal nuevo, en otro idioma. Me cansé de rellenar el mismo formulario cada semana, monté mi agente y escribí esta guía para que tú no pierdas el tiempo que perdí yo.</p>
+      <p>No soy contador ni programador. Es mi método, el que uso cada semana.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>¿Es para ti?</h2>
+    <div class="fit">
+      <div class="si"><h3>Sí, si…</h3><ul>
+        <li>Trabajas a recibos verdes en Portugal, o estás a punto de abrir actividad</li>
+        <li>Tienes clientes en Portugal, en Europa o fuera</li>
+        <li>Combinas un contrato con trabajos por tu cuenta</li>
+        <li>Quieres dejar de perder tiempo con el portal y tener tus números claros</li>
+        <li>Nunca has usado un agente de IA, o solo has usado ChatGPT</li>
+      </ul></div>
+      <div><h3>No, si…</h3><ul>
+        <li>Buscas que alguien te haga la declaración de IRS: para eso está tu contabilista</li>
+        <li>Tienes una empresa (Lda.) con contabilidad organizada</li>
+        <li>Quieres un curso técnico de programación o automatización</li>
+      </ul></div>
+    </div>
+    <p class="honest"><b>Te lo digo claro:</b> esta guía no sustituye a tu contabilista certificado. Te ayuda a llegar a él con todo ordenado. Las cifras (límite de 15.000 €, Segurança Social, IRS) están comprobadas en fuentes oficiales a diciembre de 2026.</p>
+  </div>
+</section>
+
+<section class="band crema">
+  <div class="in" style="max-width:820px">
+    <h2>Preguntas frecuentes</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="final band" id="comprar">
+  <div class="in">
+    <h2>Empieza esta semana</h2>
+    <p>Hoy creas tu agente. Mañana le pegas las instrucciones. En tu próximo cobro emites tu primer recibo con él. Y a fin de mes, tu primer cierre en PDF.</p>
+    <div class="box">
+      <p class="price" id="price" hidden></p>
+      <ul>
+        <li>La guía completa en español (89 páginas)</li>
+        <li>La edición completa en português</li>
+        <li>Las instrucciones del agente, 50 frases, calendario y glosario</li>
+      </ul>
+      <a class="btn buy" href="#comprar">Quiero la guía</a>
+      <p class="small">Pago seguro con Hotmart. Garantía de 15 días: si no es para ti, te devuelven el dinero.</p>
+    </div>
+  </div>
+</section>
+
+<footer>Recibos verdes sin drama · Una guía de Carlos Caguana · Búscame en YouTube como Carlos Caguana</footer>
+
+<script>
+{
+// Pon aquí el enlace de pago de Hotmart y el precio
+const COMPRA = "https://pay.hotmart.com/A108971842Y";
+const PRECIO = "19 €";
+
+if (COMPRA) for (const a of document.querySelectorAll('a.buy')) a.href = COMPRA;
+if (PRECIO) { const p = document.getElementById('price'); p.textContent = PRECIO; p.hidden = false; }
+
+const partes = [
+  ["Parte I · Entender", ["Qué son los recibos verdes", "Qué es un agente de IA (y por qué no es ChatGPT)"]],
+  ["Parte II · Montar tu sistema", ["Crea tu agente «Finanzas Portugal»", "La bóveda: tus claves y tu tranquilidad", "Emitir recibos: tu primera vez", "Clientes de fuera: Europa y el mundo", "El portal sin tener que entrar"]],
+  ["Parte III · Llevar la cuenta", ["El límite de los 15.000 €", "Segurança Social: lo que pagas cada mes", "IRS: la declaración de cada año", "Si además trabajas con contrato"]],
+  ["Parte IV · Cerrar el año", ["El cierre de mes: un PDF con todo", "Mi archivo en papel", "La entrega al contabilista", "Errores comunes y cómo arreglarlos"]]
+];
+document.getElementById('parts').innerHTML = partes.map(([t, cs]) =>
+  `<div class="part"><h3>${t}</h3><ol>${cs.map(c => `<li>${c}</li>`).join('')}</ol></div>`).join('');
+
+const paginas = [
+  ["pag-historia.jpg", "Mi historia: el día que me cansé del mismo formulario"],
+  ["pag-cap1.jpg", "Capítulo 1: los tres documentos, explicados con ejemplos"],
+  ["pag-cap4.jpg", "Cada capítulo abre con una ilustración"],
+  ["pag-limite.jpg", "La Segurança Social, explicada sin jerga"],
+  ["pag-anexo.jpg", "Anexo A: las instrucciones de mi agente, listas para copiar"]
+];
+const track = document.getElementById('track');
+track.innerHTML = paginas.map(([f, c]) => `<figure><img src="${f}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const move = d => track.scrollBy({ left: d * (track.firstElementChild.offsetWidth + 18), behavior: 'smooth' });
+document.getElementById('prev').onclick = () => move(-1);
+document.getElementById('next').onclick = () => move(1);
+track.tabIndex = 0;
+track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') move(1); if (e.key === 'ArrowLeft') move(-1); });
+
+const faq = [
+  ["No sé nada de inteligencia artificial. ¿Me sirve?", "Sí. La guía está escrita para alguien que nunca ha usado un agente. Al agente se le habla con frases normales, como a una persona, y te enseño paso a paso cómo crearlo y qué decirle."],
+  ["¿Qué agente necesito? ¿Cuánto cuesta?", "Yo uso Grokbot, pero el método funciona con cualquier agente que pueda navegar por webs, guardar archivos y recordar lo que le cuentas, como el modo agente de ChatGPT o los agentes de Claude. Los precios de estas herramientas cambian a menudo; la guía te dice cómo probarlas antes de pagar."],
+  ["¿Es seguro darle acceso al Portal das Finanças?", "Ninguna herramienta es cien por cien segura, y no te voy a decir lo contrario. Hay un capítulo entero sobre cómo hacerlo con cuidado: la contraseña en una bóveda aparte, el agente nunca emite sin tu «sí», y una revisión semanal de todo lo que hizo."],
+  ["¿Sustituye a mi contabilista?", "No. La guía te ayuda a organizarte durante el año para llegar a tu contabilista con todo ordenado. Las decisiones fiscales y las declaraciones siguen siendo cosa suya."],
+  ["Acabo de llegar y todavía no he abierto actividad. ¿Me sirve?", "Sí. El capítulo 1 explica qué es abrir actividad y qué decides en ese momento: categoría B, régimen simplificado y exención de IVA por el artículo 53."],
+  ["Tengo clientes fuera de Portugal. ¿Está cubierto?", "Sí. Hay un capítulo para clientes de otros países de la Unión Europea (autoliquidación y comprobación en VIES) y para clientes fuera de la UE."],
+  ["¿En qué idioma está?", "Recibes las dos ediciones completas: una en español, con los términos del portal en portugués, y otra en portugués de Portugal."],
+  ["¿Cómo la recibo?", "Al completar la compra en Hotmart recibes el acceso a los PDF por correo, al momento."]
+];
+document.getElementById('faq').innerHTML = faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
